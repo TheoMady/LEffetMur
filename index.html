@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>L'Effet Mur — Le mur interactif qui anime vos événements</title>
+<meta name="description" content="L'Effet Mur : mur lumineux interactif qui réagit au toucher pour animer vos événements. Team building, événements, sport-santé, prévention, fêtes privées et marques. Basés à Poitiers (86)." />
+<link rel="icon" type="image/png" href="images/logo-effet-mur.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/effet-mur.css" />
+</head>
+<body data-theme="arcade">
+<div class="site">
+
+  <!-- ================= NAV ================= -->
+  <header class="nav">
+    <div class="wrap nav__in">
+      <a class="brand" href="index.html" style="gap:4px"><img class="brand__logo" src="images/logo-effet-mur.png" alt="L'Effet Mur" /><span class="brand__name">L'Effet Mur</span></a>
+      <nav class="nav__links" id="nav-links">
+        <a href="index.html">Le mur</a>
+        <a href="#selecteur">Prestations</a>
+        <a href="#faq">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <span class="nav__spacer"></span>
+      <a class="btn btn--primary nav__phone" href="tel:0685270783">06 85 27 07 83</a>
+      <button class="nav__burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links"><span aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="hero__title" style="margin:0 0 24px">Le mur interactif <span class="accentword">qui anime</span> vos événements.</h1>
+      <div class="hero__grid">
+        <div class="hero__intro">
+          <p class="lead" style="margin:0 0 16px">
+            Transformez vos événements en expériences interactives inoubliables.
+          </p>
+          <p class="hero__sub">
+            Notre mur lumineux réagit au toucher et invite vos participants à jouer, s'affronter
+            et s'amuser en quelques secondes. <strong>Idéal pour attirer du monde</strong>, créer de l'ambiance
+            et marquer les esprits.
+          </p>
+          <div class="hero__cta" style="margin:24px 0">
+            <a class="btn btn--primary" href="tel:0685270783">✆ 06 85 27 07 83</a>
+            <a class="btn btn--ghost" href="#selecteur">Découvrir les prestations</a>
+          </div>
+          <div class="hero__stats" style="margin:0">
+            <div class="hero__stat"><b>~ 40</b><span>jeux au choix</span></div>
+            <div class="hero__stat"><b>De 5 → 99 ans</b><span>Accessible PMR</span></div>
+            <div class="hero__stat"><b>4 départements</b><span>86 · 37 · 36 · 79</span></div>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="ratio" style="aspect-ratio:16 / 10">
+            <video src="https://lemurinteractif.eu/wp-content/uploads/2025/04/video-longue-site.mp4"
+              autoplay loop muted playsinline preload="metadata"
+              style="width:100%;height:100%;object-fit:cover;display:block"></video>
+          </div>
+          <div class="hero__badge"><span class="live"></span> En direct sur vos événements</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SÉLECTEUR + MUR LED ================= -->
+  <section class="selector section-sep" id="selecteur">
+    <div class="wrap">
+      <div class="selector__head">
+        <h2>C'est pour quel genre d'événement&nbsp;?</h2>
+      </div>
+
+      <div class="selector__tabs" role="tablist" style="margin:0 0 56px">
+        <div class="utab" role="tab" aria-selected="true" tabindex="0" data-index="0" data-color="#ff5c5c" style="--u:#ff5c5c">
+          <span class="utab__thumb"><img src="images/team-building.jpg" alt="" /></span>
+          <span class="utab__label">Team building & séminaires</span>
+        </div>
+        <div class="utab" role="tab" aria-selected="false" tabindex="0" data-index="1" data-color="#4da3ff" style="--u:#4da3ff">
+          <span class="utab__thumb"><img src="images/evenements.jpg" alt="" /></span>
+          <span class="utab__label">Événements & manifestations</span>
+        </div>
+        <div class="utab" role="tab" aria-selected="false" tabindex="0" data-index="2" data-color="#3ec98a" style="--u:#3ec98a">
+          <span class="utab__thumb"><img src="images/sport-sante.jpg" alt="" /></span>
+          <span class="utab__label">Sport-santé & divertissement</span>
+        </div>
+        <div class="utab" role="tab" aria-selected="false" tabindex="0" data-index="3" data-color="#ffce3a" style="--u:#ffce3a">
+          <span class="utab__thumb"><img src="images/sensibilisation.jpg" alt="" /></span>
+          <span class="utab__label">Sensibilisation & prévention</span>
+        </div>
+        <div class="utab" role="tab" aria-selected="false" tabindex="0" data-index="4" data-color="#b98cff" style="--u:#b98cff">
+          <span class="utab__thumb"><img src="images/evenements-prives.png" alt="" /></span>
+          <span class="utab__label">Événements privés</span>
+        </div>
+        <div class="utab" role="tab" aria-selected="false" tabindex="0" data-index="5" data-color="#ff5cc8" style="--u:#ff5cc8">
+          <span class="utab__thumb"><img src="images/valorisation-marque.png" alt="" /></span>
+          <span class="utab__label">Valorisation de marque</span>
+        </div>
+      </div>
+
+      <div class="selector__stage">
+        <div class="wall" id="wall">
+          <div class="wall__inner">
+            <div class="wall__screen">
+              <img data-active="1" src="images/team-building.jpg" alt="Photo : team building & séminaires" />
+              <img data-active="0" src="images/evenements.jpg" alt="Photo : événements & manifestations" />
+              <img data-active="0" src="images/sport-sante.jpg" alt="Photo : sport-santé & divertissement" />
+              <img data-active="0" src="images/sensibilisation.jpg" alt="Photo : sensibilisation & prévention" />
+              <img data-active="0" src="images/evenements-prives.png" alt="Photo : événements privés" />
+              <img data-active="0" src="images/valorisation-marque.png" alt="Photo : valorisation de marque" />
+            </div>
+            <div class="wall__matrix" id="wallMatrix" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="upanel" id="upanel">
+          <div class="upanel__pane is-active" data-index="0">
+            <h3>Team building & séminaires</h3>
+            <p>Soudez vos équipes autour d'un même défi : on rit, on s'affronte, on coopère. L'Effet Mur encourage la communication, renforce la cohésion et révèle les talents de chacun.</p>
+            <ul class="upanel__points">
+              <li>1 mur interactif avec mode solo ou battle</li>
+              <li>Classements, challenges et défis d'équipe</li>
+              <li>Intérieur ou en extérieur</li>
+            </ul>
+            <a class="btn btn--primary" href="prestation.html?u=team-building">En savoir plus →</a>
+          </div>
+          <div class="upanel__pane" data-index="1">
+            <h3>Événements & manifestations</h3>
+            <p>Un point d'attraction visible de loin qui attire les regards, génère du passage et contribue à créer une ambiance conviviale tout au long de votre événement.</p>
+            <ul class="upanel__points">
+              <li>Visible de loin, capte immédiatement l'attention</li>
+              <li>Flux de participants continu</li>
+              <li>Personnalisation aux couleurs de votre événement</li>
+            </ul>
+            <a class="btn btn--primary" href="prestation.html?u=evenements">En savoir plus →</a>
+          </div>
+          <div class="upanel__pane" data-index="2">
+            <h3>Sport-santé & divertissement</h3>
+            <p>Des défis interactifs mêlant mouvement, réflexion et rapidité, chacun participe à son rythme tout en prenant plaisir à relever de nouveaux challenges.</p>
+            <ul class="upanel__points">
+              <li>Jeux ludiques, tous niveaux</li>
+              <li>Mesure des réflexes & scores</li>
+              <li>Parfait pour des journées sport-santé</li>
+            </ul>
+            <a class="btn btn--primary" href="prestation.html?u=sport-sante">En savoir plus →</a>
+          </div>
+          <div class="upanel__pane" data-index="3">
+            <h3>Sensibilisation & prévention</h3>
+            <p>Faire passer un message qui reste, en s'amusant. Des défis sur-mesure pour aborder la sécurité routière ainsi que la sécurité au travail.</p>
+            <ul class="upanel__points">
+              <li>La pédagogie active par le jeu renforce la mémorisation</li>
+              <li>Sensibilisation alcool, fatigue et distraction au volant</li>
+              <li>Sensibilisation au port des EPI au travail</li>
+            </ul>
+            <a class="btn btn--primary" href="prestation.html?u=prevention">En savoir plus →</a>
+          </div>
+          <div class="upanel__pane" data-index="4">
+            <h3>Événements privés</h3>
+            <p>Anniversaires, mariages, fêtes de famille : l'animation qui surprend tout le monde, des enfants aux grands-parents. Un souvenir collectif qui marque les esprits.</p>
+            <ul class="upanel__points">
+              <li>De 5 à 99 ans, accessible PMR</li>
+              <li>Mise en place en quelques minutes</li>
+              <li>Favorise les échanges entre les invités</li>
+            </ul>
+            <a class="btn btn--primary" href="prestation.html?u=prives">En savoir plus →</a>
+          </div>
+          <div class="upanel__pane" data-index="5">
+            <h3>Valorisation de marque</h3>
+            <p>Un mur à vos couleurs et des jeux personnalisés pour marquer les esprits. Capture de leads, habillage et mécaniques de jeu pensées pour votre message.</p>
+            <ul class="upanel__points">
+              <li>Branding 100 % à vos couleurs</li>
+              <li>Jeux & récompenses sur-mesure</li>
+              <li>Collecte d'e-mails / leads</li>
+            </ul>
+            <a class="btn btn--primary" href="prestation.html?u=marque">En savoir plus →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ÉTAPES ================= -->
+  <section class="section-sep">
+    <div class="wrap">
+      <h2>Trois étapes, zéro prise de tête.</h2>
+      <div class="grid etapes__grid" style="margin-top:40px">
+        <div class="etape">
+          <div class="etape__k">01</div>
+          <div class="etape__media"><img src="images/etape-installation.png" alt="Illustration : on installe" /></div>
+          <h3>On installe</h3>
+          <p>Mur lumineux clé en main, en intérieur ou en extérieur. Nous assurons l'installation, les réglages et la mise en route pour que tout soit prêt en quelques minutes.</p>
+        </div>
+        <div class="etape">
+          <div class="etape__k">02</div>
+          <div class="etape__media"><img src="images/etape-jouent.jpg" alt="Illustration : on anime" /></div>
+          <h3>On anime</h3>
+          <p>Nous animons les parties, lançons les challenges et encourageons les participants. Seul ou en équipe, chacun peut se challenger et tenter de battre les meilleurs scores.</p>
+        </div>
+        <div class="etape">
+          <div class="etape__k">03</div>
+          <div class="etape__media"><img src="images/etape-ambiance.png" alt="Illustration : l'ambiance monte" /></div>
+          <h3>L'ambiance monte</h3>
+          <p>Défis, encouragements, esprit de compétition et fous rires s'enchaînent naturellement. Une animation fédératrice qui crée des souvenirs durables pour tous les participants.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CHIFFRES ================= -->
+  <section class="section-sep">
+    <div class="wrap">
+      <div class="stats">
+        <div class="grid stats__grid">
+          <div class="stat"><div class="stat__n">5<span class="sfx" style="line-height:1">→ 99 ans</span></div><div class="stat__l">et accessible PMR</div></div>
+          <div class="stat"><div class="stat__n">~ 40</div><div class="stat__l">jeux au choix</div></div>
+          <div class="stat"><div class="stat__n">2<span class="sfx" style="line-height:1">murs</span></div><div class="stat__l">en multijoueur</div></div>
+          <div class="stat"><div class="stat__n">4<span class="sfx" style="line-height:1">départements</span></div><div class="stat__l">86 · 37 · 36 · 79</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TÉMOIGNAGES / AVIS GOOGLE ================= -->
+  <section class="section-sep">
+    <div class="wrap">
+      <h2>L'effet, dans la vraie vie.</h2>
+
+      <!-- Bandeau note Google. Pour modifier : ajuste la note (5,0), le nombre
+           d'avis dans .reviews__count, et le lien du bouton si besoin. -->
+      <div class="reviews__head">
+        <div class="reviews__score">
+          <img class="reviews__glogo" src="images/logos/google-g.svg" alt="" aria-hidden="true" />
+          <div class="reviews__scoreText">
+            <div class="reviews__scoreTop">
+              <span class="reviews__num">5,0</span>
+              <span class="stars" role="img" aria-label="Note de 5 sur 5">★★★★★</span>
+            </div>
+            <span class="reviews__count">Avis vérifiés sur <b>Google</b></span>
+          </div>
+        </div>
+        <a class="btn btn--ghost reviews__cta" href="https://www.google.com/maps?cid=2216291557762208182" target="_blank" rel="noopener">Voir les avis sur Google →</a>
+      </div>
+
+      <div class="grid tmoins__grid" style="margin-top:28px">
+        <article class="tmoin">
+          <div class="tmoin__top">
+            <span class="stars" role="img" aria-label="5 sur 5">★★★★★</span>
+            <img class="tmoin__g" src="images/logos/google-g.svg" alt="Avis Google" />
+          </div>
+          <p class="tmoin__quote">Merci à Théo pour son excellente animation&nbsp;! Avec sa sympathie et sa bonne humeur, il a su embarquer tout le monde dans l'activité. 👏 Je recommande sans hésiter, que ce soit pour un mariage, un anniversaire, une fête de famille ou un événement entre amis. L'Effet Mur plaira à toutes les générations, quels que soient l'âge ou le niveau sportif.</p>
+          <div class="tmoin__who">
+            <div><b>Pauline Charrier</b><span>Séminaire d'entreprise</span></div>
+          </div>
+        </article>
+        <article class="tmoin">
+          <div class="tmoin__top">
+            <span class="stars" role="img" aria-label="5 sur 5">★★★★★</span>
+            <img class="tmoin__g" src="images/logos/google-g.svg" alt="Avis Google" />
+          </div>
+          <p class="tmoin__quote">Nous avons fait appel à L'Effet Mur pour un événement privé et le résultat a dépassé nos attentes. L'organisation était fluide, l'équipe très professionnelle et l'ambiance exceptionnelle du début à la fin. Une activité parfaite pour créer du lien et rendre un événement vraiment mémorable.</p>
+          <div class="tmoin__who">
+            <div><b>Anaelle Montagnac</b><span>Événement privé</span></div>
+          </div>
+        </article>
+        <article class="tmoin">
+          <div class="tmoin__top">
+            <span class="stars" role="img" aria-label="5 sur 5">★★★★★</span>
+            <img class="tmoin__g" src="images/logos/google-g.svg" alt="Avis Google" />
+          </div>
+          <p class="tmoin__quote">J'ai eu l'occasion de tester L'Effet Mur sur Poitiers, quelle belle surprise&nbsp;! Super accueil et animation dynamique, facile à intégrer dans tout type d'événement. Je recommande&nbsp;!</p>
+          <div class="tmoin__who">
+            <div><b>Thomas Pageot</b><span>Poitiers (86)</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="logos">
+        <span class="lbl">Ils ont utilisé le mur interactif</span>
+        <div class="logos__row">
+          <div class="logo-chip"><img src="images/logos/mg-motor.svg" alt="MG Motor" /></div>
+          <div class="logo-chip"><img src="images/logos/marathon-poitiers.png" alt="Marathon Poitiers Futuroscope" /></div>
+          <div class="logo-chip"><img src="images/logos/danone.png" alt="Danone" /></div>
+          <div class="logo-chip"><img src="images/logos/puma.png" alt="Puma" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section-sep" id="faq">
+    <div class="wrap faq__grid">
+      <div>
+        <h2>On répond avant que vous demandiez.</h2>
+        <p class="lead" style="margin-top:18px">Une question qui n'est pas là&nbsp;? Appelez-nous, on adore parler de vos projets.</p>
+        <a class="btn btn--primary" href="tel:0685270783" style="margin-top:22px">✆ 06 85 27 07 83</a>
+      </div>
+      <div class="faq__list">
+        <div class="faq__item" data-open="1">
+          <button class="faq__q" aria-expanded="true">Le mur convient-il aux enfants et aux personnes à mobilité réduite ?<span class="ic"></span></button>
+          <div class="faq__a"><p>Oui. Le mur est conçu pour être accessible à tous, de 5 à 99 ans. La hauteur des zones de jeu peut être ajustée afin de permettre la participation des enfants, des adultes et des personnes à mobilité réduite.</p></div>
+        </div>
+        <div class="faq__item" data-open="0">
+          <button class="faq__q" aria-expanded="false">Faut-il une personne pour encadrer l'animation ?<span class="ic"></span></button>
+          <div class="faq__a"><p>Non. Nous assurons l'animation, l'accompagnement des participants et la gestion des défis tout au long de la prestation.</p></div>
+        </div>
+        <div class="faq__item" data-open="0">
+          <button class="faq__q" aria-expanded="false">Combien de temps dure une animation ?<span class="ic"></span></button>
+          <div class="faq__a"><p>L'animation s'adapte à votre événement : quelques heures, une demi-journée, une journée complète ou plusieurs jours.</p></div>
+        </div>
+        <div class="faq__item" data-open="0">
+          <button class="faq__q" aria-expanded="false">Combien de joueurs peuvent participer en même temps ?<span class="ic"></span></button>
+          <div class="faq__a"><p>Plusieurs configurations sont possibles selon l'animation souhaitée. Le mur peut être utilisé en mode solo, en battle face-à-face ou en défis par équipes. Certains jeux permettent également à plusieurs participants de jouer ensemble. Les parties étant courtes et dynamiques, la rotation des joueurs est rapide et permet à un grand nombre de personnes de participer.</p></div>
+        </div>
+        <div class="faq__item" data-open="0">
+          <button class="faq__q" aria-expanded="false">Les participants doivent-ils être sportifs ?<span class="ic"></span></button>
+          <div class="faq__a"><p>Pas du tout. Les jeux sont accessibles à tous les niveaux et privilégient avant tout le plaisir, la réactivité et la participation.</p></div>
+        </div>
+        <div class="faq__item" data-open="0">
+          <button class="faq__q" aria-expanded="false">Quels types d'événements peuvent accueillir L'Effet Mur ?<span class="ic"></span></button>
+          <div class="faq__a"><p>L'Effet Mur s'adapte à tous types d'événements comme les festivals, manifestations sportives, événements d'entreprises, salons, fêtes de village, événements privés, actions de prévention ou animations commerciales.</p></div>
+        </div>
+        <div class="faq__item" data-open="0">
+          <button class="faq__q" aria-expanded="false">Peut-on l'installer en intérieur comme en extérieur ?<span class="ic"></span></button>
+          <div class="faq__a"><p>Oui. L'Effet Mur s'adapte aussi bien aux espaces intérieurs qu'aux événements en extérieur. En cas d'installation en plein air, nous prévoyons les protections nécessaires selon les conditions météorologiques. Le mur dispose d'une autonomie d'environ 3 heures et peut également fonctionner sur une simple prise électrique.</p></div>
+        </div>
+        <div class="faq__item" data-open="0">
+          <button class="faq__q" aria-expanded="false">De quelle surface et de quel équipement avez-vous besoin ?<span class="ic"></span></button>
+          <div class="faq__a"><p>Le mur occupe un espace comparable à celui d'un but de handball (L.232cm et H.183cm, P.80cm). Quelques mètres carrés suffisent pour installer l'animation dans de bonnes conditions. Nous nous chargeons du transport, de l'installation, des réglages et du démontage. Une simple prise électrique est généralement suffisante.</p></div>
+        </div>
+        <div class="faq__item" data-open="0">
+          <button class="faq__q" aria-expanded="false">Peut-on personnaliser le mur aux couleurs de notre marque ?<span class="ic"></span></button>
+          <div class="faq__a"><p>Oui. Le mur peut être personnalisé aux couleurs de votre événement, de votre collectivité ou de votre entreprise. Nous pouvons également intégrer des messages, logos, contenus spécifiques grâce au branding ou créer des animations sur mesure selon vos objectifs.</p></div>
+        </div>
+        <div class="faq__item" data-open="0">
+          <button class="faq__q" aria-expanded="false">Quelles zones desservez-vous autour de Poitiers ?<span class="ic"></span></button>
+          <div class="faq__a"><p>Nous intervenons principalement dans la Vienne (86), l'Indre-et-Loire (37), l'Indre (36) et les Deux-Sèvres (79). Des déplacements sont également possibles partout en France selon votre projet.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FONDATEUR ================= -->
+  <section class="section-sep founder">
+    <div class="wrap">
+      <figure class="founder__card">
+        <img class="founder__photo" src="images/theo-fondateur.jpg" alt="Théo Mady, fondateur de L'Effet Mur, aux côtés du mur interactif" />
+        <figcaption class="founder__note">
+          <p class="founder__quote">«&nbsp;De la première prise de contact au jour J, je vous accompagne personnellement pour la mise en place et l'animation du mur interactif. Mon objectif&nbsp;: que votre événement soit une vraie réussite, et un super souvenir.&nbsp;»</p>
+          <p class="founder__sign"><b>Théo Mady</b><span>Fondateur de L'Effet Mur</span></p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section-sep contact" id="contact">
+    <div class="wrap contact__grid">
+      <div class="contact__intro">
+        <h2>Écrivez-nous.</h2>
+        <p class="lead">Un projet, une date, une question&nbsp;? Remplissez le formulaire, votre message part directement dans notre boîte.</p>
+        <ul class="contact__meta">
+          <li><span class="contact__lbl">Téléphone</span><a href="tel:0685270783">06 85 27 07 83</a></li>
+          <li><span class="contact__lbl">E-mail</span><a href="mailto:leffetmur@gmail.com">leffetmur@gmail.com</a></li>
+          <li><span class="contact__lbl">Basés à</span><span>Poitiers (86)</span></li>
+        </ul>
+      </div>
+
+      <form class="contact__form">
+        <div class="field">
+          <label for="c-nom">Nom</label>
+          <input id="c-nom" type="text" required autocomplete="name" placeholder="Votre nom" />
+        </div>
+        <div class="field">
+          <label for="c-email">E-mail</label>
+          <input id="c-email" type="email" required autocomplete="email" placeholder="vous@exemple.fr" />
+        </div>
+        <div class="field">
+          <label for="c-sujet">Sujet</label>
+          <input id="c-sujet" type="text" placeholder="L'objet de votre demande" />
+        </div>
+        <div class="field">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" required rows="5" placeholder="Dites-nous la date, le lieu et le public…"></textarea>
+        </div>
+        <button class="btn btn--primary contact__send" type="submit">Envoyer le message →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="wrap" style="padding-block:56px">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" style="gap:4px;color:rgb(255,255,255)"><img class="brand__logo" src="images/logo-effet-mur.png" alt="L'Effet Mur" /> L'Effet Mur</a>
+          <p>Animation interactive événementielle. Le mur lumineux qui crée l'attroupement, basé à Poitiers (86).</p>
+        </div>
+        <div>
+          <h4>Prestations</h4>
+          <ul>
+            <li><a href="prestation.html?u=team-building">Team building & séminaires</a></li>
+            <li><a href="prestation.html?u=evenements">Événements & manifestations</a></li>
+            <li><a href="prestation.html?u=sport-sante">Sport-santé & divertissement</a></li>
+            <li><a href="prestation.html?u=prevention">Sensibilisation & prévention</a></li>
+            <li><a href="prestation.html?u=prives">Événements privés</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Zones desservies</h4>
+          <ul>
+            <li>Vienne (86)</li><li>Indre-et-Loire (37)</li>
+            <li>Indre (36)</li><li>Deux-Sèvres (79)</li>
+            <li>France sur demande</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:0685270783">06 85 27 07 83</a></li>
+            <li><a href="mailto:leffetmur@gmail.com">leffetmur@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 L'Effet Mur, Tous droits réservés.</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/site.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Prestation — L'Effet Mur</title>
+<meta name="description" content="Découvrez nos prestations de mur interactif : team building, événements, sport-santé, prévention, fêtes privées et valorisation de marque. L'Effet Mur, basés à Poitiers." />
+<link rel="icon" type="image/png" href="images/logo-effet-mur.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/effet-mur.css" />
+<link rel="stylesheet" href="css/prestation.css" />
+</head>
+<body data-theme="arcade">
+<div class="site">
+
+  <!-- ================= NAV ================= -->
+  <header class="nav">
+    <div class="wrap nav__in">
+      <a class="brand" href="index.html" style="gap:4px"><img class="brand__logo" src="images/logo-effet-mur.png" alt="L'Effet Mur" /><span class="brand__name">L'Effet Mur</span></a>
+      <nav class="nav__links" id="nav-links">
+        <a href="index.html">Le mur</a>
+        <a href="index.html#selecteur">Prestations</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <span class="nav__spacer"></span>
+      <a class="btn btn--primary nav__phone" href="tel:0685270783">06 85 27 07 83</a>
+      <button class="nav__burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links"><span aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <!-- ================= CONTENU DE LA PRESTATION (rendu par prestation.js) ================= -->
+  <main id="prestation-content"></main>
+
+  <!-- ================= CONTACT (formulaire) ================= -->
+  <section class="section-sep contact" id="contact">
+    <div class="wrap contact__grid">
+      <div class="contact__intro">
+        <h2>Écrivez-nous.</h2>
+        <p class="lead">Un projet, une date, une question&nbsp;? Remplissez le formulaire, votre message part directement dans notre boîte.</p>
+        <ul class="contact__meta">
+          <li><span class="contact__lbl">Téléphone</span><a href="tel:0685270783">06 85 27 07 83</a></li>
+          <li><span class="contact__lbl">E-mail</span><a href="mailto:leffetmur@gmail.com">leffetmur@gmail.com</a></li>
+          <li><span class="contact__lbl">Basés à</span><span>Poitiers (86)</span></li>
+        </ul>
+      </div>
+
+      <form class="contact__form">
+        <div class="field">
+          <label for="c-nom">Nom</label>
+          <input id="c-nom" type="text" required autocomplete="name" placeholder="Votre nom" />
+        </div>
+        <div class="field">
+          <label for="c-email">E-mail</label>
+          <input id="c-email" type="email" required autocomplete="email" placeholder="vous@exemple.fr" />
+        </div>
+        <div class="field">
+          <label for="c-sujet">Sujet</label>
+          <input id="c-sujet" type="text" placeholder="L'objet de votre demande" />
+        </div>
+        <div class="field">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" required rows="5" placeholder="Dites-nous la date, le lieu et le public…"></textarea>
+        </div>
+        <button class="btn btn--primary contact__send" type="submit">Envoyer le message →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="wrap" style="padding-block:56px">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" style="gap:4px;color:rgb(255,255,255)"><img class="brand__logo" src="images/logo-effet-mur.png" alt="L'Effet Mur" /> L'Effet Mur</a>
+          <p>Animation interactive événementielle. Le mur lumineux qui crée l'attroupement, basé à Poitiers (86).</p>
+        </div>
+        <div>
+          <h4>Prestations</h4>
+          <ul>
+            <li><a href="prestation.html?u=team-building">Team building & séminaires</a></li>
+            <li><a href="prestation.html?u=evenements">Événements & manifestations</a></li>
+            <li><a href="prestation.html?u=sport-sante">Sport-santé & divertissement</a></li>
+            <li><a href="prestation.html?u=prevention">Sensibilisation & prévention</a></li>
+            <li><a href="prestation.html?u=prives">Événements privés</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Zones desservies</h4>
+          <ul>
+            <li>Vienne (86)</li><li>Indre-et-Loire (37)</li>
+            <li>Indre (36)</li><li>Deux-Sèvres (79)</li>
+            <li>France sur demande</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:0685270783">06 85 27 07 83</a></li>
+            <li><a href="mailto:leffetmur@gmail.com">leffetmur@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 L'Effet Mur, Tous droits réservés.</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/prestation.js"></script>
+</body>
+</html>
